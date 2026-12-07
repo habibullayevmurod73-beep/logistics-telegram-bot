@@ -1,0 +1,51 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Virtual environments ---
+venv/
+.venv/
+env/
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# --- Databases ---
+*.db
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# --- Backups, archives, logs ---
+backups/
+*backup*/
+*.zip
+*.rar
+*.log
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.agent/
+.gemini/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- logistics_bot ---
+# config.py holds the bot token and card number -> commit config.example.py instead
+config.py
+# Real client data (companies, balances, invoices)
+data/
+wheels/
+*.xlsx
+*.json
